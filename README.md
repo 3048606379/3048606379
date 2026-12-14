@@ -2,7 +2,7 @@
 
 <sub><code>ID-MINGZHI &nbsp;//&nbsp; STATUS MONITOR &nbsp;//&nbsp; DATA-Ø01</code></sub>
 
-<img src="assets/header.svg?v=2" alt="MINGZHI://TENET" width="100%" />
+<img src="assets/header.svg?v=3" alt="MINGZHI://TENET" width="100%" />
 
 **[ `[ 00 ]` PORTAL · mingzhi-wiki.art `ENTER ->` ](https://www.mingzhi-wiki.art)**
 
