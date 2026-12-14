@@ -1,69 +1,86 @@
 <div align="center">
 
+<sub><code>ID-MINGZHI &nbsp;//&nbsp; STATUS MONITOR &nbsp;//&nbsp; DATA-Ø01</code></sub>
+
 <img src="assets/header.svg" alt="MINGZHI://TENET" width="100%" />
 
-[ `01` WEBSITE ENTER -> ](https://www.mingzhi-wiki.art) · [ `02` GITHUB ENTER -> ](https://github.com/3048606379)
+**[ `[ 00 ]` PORTAL · mingzhi-wiki.art `ENTER ->` ](https://www.mingzhi-wiki.art)**
 
 </div>
 
 ---
 
+## `// STATUS`
+
+```ansi
+[0;95m┌─[ STATUS MONITOR ]────────────────────────────────────────────[0m[0;97m[ SYS.OK ][0m[0;95m─┐[0m
+[0;95m│[0m  [0;95m>[0m [0;90mCURRENT FOCUS[0m  [0;97mAstrBot 插件开发 & 个人博客系统迭代[0m                    [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mACTIVE DOMAIN[0m  [0;37mLLM Agent · 全栈 Web · 终端风界面设计[0m                  [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mWORKING MODE [0m  [0;37mCODE · EXPLORE · THINK[0m                                 [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mSIGNAL       [0m  [0;95mNET SECURED · CORE STABLE[0m                              [0;95m│[0m
+[0;95m└─────────────────────────────────────────────────────────────[0m[0;95m[ DATA-Ø01 ][0m[0;95m─┘[0m
+```
+
+## `// ROOMS`
+
+> 个人站点空间索引 — 同步自 [mingzhi-wiki.art](https://www.mingzhi-wiki.art)
+
+| INDEX | ROOM | DESCRIPTION | ACCESS |
+| :---: | :--- | :--- | :---: |
+| `01` | **BLOG** | 技术笔记、折腾记录与阶段性思考 | [ `ENTER ->` ](https://www.mingzhi-wiki.art/rooms#blog) |
+| `02` | **PROJECTS** | 开源插件、个人网站与实验性项目归档 | [ `ENTER ->` ](https://www.mingzhi-wiki.art/rooms#projects) |
+| `03` | **SHARE** | 工具链、配置片段与日常发现分享 | [ `ENTER ->` ](https://www.mingzhi-wiki.art/rooms#share) |
+| `04` | **STATUS** | 近期动态与系统运行状态面板 | [ `ENTER ->` ](https://www.mingzhi-wiki.art/rooms#status) |
+| `05` | **ABOUT** | 关于 銘秩 (Tenet) 与站点构建说明 | [ `ENTER ->` ](https://www.mingzhi-wiki.art/rooms#about) |
+
 ## `// ABOUT`
 
 ```ansi
 [0;95m$[0m [0;97mwhoami[0m
-[0;37m銘秩 (Tenet)[0m
+[0;97m銘秩 (Tenet)[0m [0;90m// ID-MINGZHI[0m
 
-[0;95m$[0m [0;97mcat profile.json[0m
+[0;95m$[0m [0;97mcat ~/.config/profile.json[0m
 [0;37m{[0m
-[0;37m  [0;95m"role"[0m[0;37m: ["AstrBot Plugin Developer", "Vibe Coder"],[0m
-[0;37m  [0;95m"interests"[0m[0;37m: ["Coding", "LLM Agents", "Open Source"],[0m
-[0;37m  [0;95m"website"[0m[0;37m: "https://www.mingzhi-wiki.art",[0m
-[0;37m  [0;95m"motto"[0m[0;37m: "CODE · EXPLORE · THINK"[0m
+[0;37m  [0;95m"handle"[0m[0;37m: [0;97m"Tenet"[0m[0;37m,[0m
+[0;37m  [0;95m"focus"[0m[0;37m: [[0;97m"AstrBot Plugin Development"[0m[0;37m, [0;97m"LLM Agents"[0m[0;37m, [0;97m"Full-Stack Web"[0m[0;37m],[0m
+[0;37m  [0;95m"portal"[0m[0;37m: [0;97m"https://www.mingzhi-wiki.art"[0m[0;37m,[0m
+[0;37m  [0;95m"motto"[0m[0;37m: [0;97m"CODE · EXPLORE · THINK"[0m
 [0;37m}[0m
 ```
 
-- 🔭 现在在做：**AstrBot 插件** & **个人网站**
-- 🌱 正在学习：**AI Agent** · **全栈开发**
+- 偏好极简黑底与高对比度的终端 / HUD 交互美学，把个人网站当作一台持续演进的控制台来维护。
+- 目前主要围绕 **AstrBot** 生态编写上下文与意图驱动型插件，同时持续打磨 **Next.js + TypeScript** 个人博客。
 
 ## `// PROJECTS`
 
 ```ansi
-[0;95m$[0m [0;97mls -1 ~/projects[0m
-[0;37mastrbot_plugin_suijike[0m
-[0;37mmingzhi-blog[0m
+[0;95m$[0m [0;97mls -lh ~/projects[0m
+[0;95mdrwxr-xr-x[0m  [0;97mastrbot_plugin_suijike[0m   [0;90m# 意图驱动的 AstrBot 主动搭话插件[0m
+[0;95mdrwxr-xr-x[0m  [0;97mmingzhi-blog[0m             [0;90m# 赛博终端风个人网站与博客源码[0m
 ```
 
-| 项目 | 简介 | 主要语言 |
-| --- | --- | :---: |
-| [**astrbot_plugin_suijike**](https://github.com/3048606379/astrbot_plugin_suijike) | AstrBot 插件 | `Python` |
-| [**mingzhi-blog**](https://github.com/3048606379/mingzhi-blog) | 个人网站源码 | `TypeScript` |
+| MODULE | REPOSITORY | DESCRIPTION | STACK |
+| :---: | :--- | :--- | :---: |
+| `MOD-01` | [**astrbot_plugin_suijike**](https://github.com/3048606379/astrbot_plugin_suijike) | 意图驱动的 AstrBot 主动回复插件，结合近期对话与记忆上下文生成自然搭话意图 | `Python` |
+| `MOD-02` | [**mingzhi-blog**](https://github.com/3048606379/mingzhi-blog) | 个人网站源码（mingzhi-wiki.art），包含开机自检动画、HUD 面板与斜切分栏导航 | `TypeScript` · `Next.js` |
 
 ## `// STACK`
 
-**Languages**
+**Core & Web**
 
-![Python](https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=a78bfa)
-![TypeScript](https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=a78bfa)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=a78bfa)
-![HTML5](https://img.shields.io/badge/HTML5-0A0A0A?style=flat-square&logo=html5&logoColor=a78bfa)
-![CSS3](https://img.shields.io/badge/CSS3-0A0A0A?style=flat-square&logo=css3&logoColor=a78bfa)
-![Markdown](https://img.shields.io/badge/Markdown-0A0A0A?style=flat-square&logo=markdown&logoColor=a78bfa)
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=a78bfa)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=a78bfa)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=a78bfa)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=a78bfa)
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=a78bfa)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=a78bfa)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=a78bfa)
 
-**Web & Frameworks**
+**Environment**
 
-![Next.js](https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=a78bfa)
-![React](https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=a78bfa)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0A0A0A?style=flat-square&logo=tailwindcss&logoColor=a78bfa)
-![Node.js](https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=a78bfa)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=a78bfa)
-![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=flat-square&logo=github&logoColor=a78bfa)
-![VS Code](https://img.shields.io/badge/VS%20Code-0A0A0A?style=flat-square&logo=visualstudiocode&logoColor=a78bfa)
-![Linux](https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=a78bfa)
-![Windows](https://img.shields.io/badge/Windows-0A0A0A?style=flat-square&logo=windows&logoColor=a78bfa)
+![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=a78bfa)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=a78bfa)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=a78bfa)
 
 ## `// STATS`
 
@@ -78,14 +95,17 @@
 
 ## `// LINKS`
 
-[![Website](https://img.shields.io/badge/WEBSITE-mingzhi--wiki.art-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=a78bfa)](https://www.mingzhi-wiki.art)
-[![GitHub](https://img.shields.io/badge/GITHUB-3048606379-0A0A0A?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/3048606379)
+- `01` **WEBSITE** · https://www.mingzhi-wiki.art
+- `02` **ROOMS** · [https://www.mingzhi-wiki.art/rooms](https://www.mingzhi-wiki.art/rooms)
+- `03` **GITHUB** · [https://github.com/3048606379](https://github.com/3048606379)
 
 ---
 
 <div align="center">
 
-`[ EOF ]` · thanks for stopping by
+`┌─[ EOF ]────────────────────────────────────────────[ DATA-Ø01 ]─┐`
+
+<sub><code>CODE · EXPLORE · THINK</code></sub>
 
 </div>
 
