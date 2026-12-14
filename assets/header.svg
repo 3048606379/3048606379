@@ -7,6 +7,29 @@
       .mid { fill: #8a8680; }
       .main { fill: #e8e6e3; }
       .brand { fill: #a78bfa; }
+
+      .log { opacity: 0; animation: fade-up .45s ease-out forwards; }
+      .d1 { animation-delay: .4s; }
+      .d2 { animation-delay: .9s; }
+      .d3 { animation-delay: 1.4s; }
+
+      .bar-fill {
+        transform: scaleX(0);
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: bar-grow 2.2s cubic-bezier(.2,.7,.2,1) 1.8s forwards;
+      }
+      .ready { opacity: 0; animation: fade-in .4s ease-out 4.1s forwards; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+
+      @keyframes fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fade-in { to { opacity: 1; } }
+      @keyframes bar-grow { to { transform: scaleX(1); } }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .log, .bar-fill, .ready, .cursor { animation: none; opacity: 1; transform: none; }
+      }
     </style>
     <pattern id="ruler" width="10" height="8" patternUnits="userSpaceOnUse">
       <line x1="0" y1="0.5" x2="6" y2="0.5" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1"/>
@@ -39,14 +62,16 @@
 
   <!-- boot log -->
   <g font-size="12" class="mono" text-anchor="middle">
-    <text x="450" y="214"><tspan class="brand">&gt;</tspan><tspan class="soft"> booting core system ........... </tspan><tspan class="brand">OK</tspan></text>
-    <text x="450" y="232"><tspan class="brand">&gt;</tspan><tspan class="soft"> loading modules [blog, projects, about]</tspan></text>
-    <text x="450" y="250"><tspan class="brand">&gt;</tspan><tspan class="soft"> syncing content index ......... </tspan><tspan class="brand">OK</tspan></text>
+    <text x="450" y="214" class="log d1"><tspan class="brand">&gt;</tspan><tspan class="soft"> booting core system ........... </tspan><tspan class="brand">OK</tspan></text>
+    <text x="450" y="232" class="log d2"><tspan class="brand">&gt;</tspan><tspan class="soft"> loading modules [blog, projects, about]</tspan></text>
+    <text x="450" y="250" class="log d3"><tspan class="brand">&gt;</tspan><tspan class="soft"> syncing content index ......... </tspan><tspan class="brand">OK</tspan></text>
   </g>
 
   <!-- progress bar -->
   <rect x="290" y="268" width="320" height="8" fill="none" stroke="#2a2a2a"/>
-  <rect x="291" y="269" width="318" height="6" fill="#a78bfa"/>
+  <rect x="291" y="269" width="318" height="6" fill="#a78bfa" class="bar-fill"/>
+  <text x="622" y="277" font-size="10" letter-spacing="2" class="mono brand ready">READY</text>
+  <rect x="676" y="269" width="8" height="8" fill="#a78bfa" class="cursor"/>
 
   <!-- pointer coords -->
   <text x="848" y="278" text-anchor="end" font-size="9" letter-spacing="2" class="mono dim">X 0000&#160;&#160;Y 0000</text>
