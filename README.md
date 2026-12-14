@@ -14,10 +14,10 @@
 
 ```ansi
 [0;95m┌─[ STATUS MONITOR ]────────────────────────────────────────────[0m[0;97m[ SYS.OK ][0m[0;95m─┐[0m
-[0;95m│[0m  [0;95m>[0m [0;90mCURRENT FOCUS[0m  [0;97mAstrBot 插件开发 & 个人博客系统迭代[0m                    [0;95m│[0m
-[0;95m│[0m  [0;95m>[0m [0;90mACTIVE DOMAIN[0m  [0;37mLLM Agent · 全栈 Web · 终端风界面设计[0m                  [0;95m│[0m
-[0;95m│[0m  [0;95m>[0m [0;90mWORKING MODE [0m  [0;37mCODE · EXPLORE · THINK[0m                                 [0;95m│[0m
-[0;95m│[0m  [0;95m>[0m [0;90mSIGNAL       [0m  [0;95mNET SECURED · CORE STABLE[0m                              [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mCURRENT FOCUS[0m  [0;97mAstrBot plugins & personal site[0m                        [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mACTIVE DOMAIN[0m  [0;37mLLM Agents / Full-Stack Web[0m                            [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mWORKING MODE [0m  [0;37mCODE / EXPLORE / THINK[0m                                 [0;95m│[0m
+[0;95m│[0m  [0;95m>[0m [0;90mSIGNAL       [0m  [0;95mNET SECURED / CORE STABLE[0m                              [0;95m│[0m
 [0;95m└─────────────────────────────────────────────────────────────[0m[0;95m[ DATA-Ø01 ][0m[0;95m─┘[0m
 ```
 
