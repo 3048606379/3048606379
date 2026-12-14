@@ -38,17 +38,15 @@
   <text x="450" y="174" text-anchor="middle" font-size="12" letter-spacing="6" class="mono mid">CODE · EXPLORE · THINK</text>
 
   <!-- boot log -->
-  <g font-size="12" class="mono">
-    <text x="52" y="214"><tspan class="brand">&gt;</tspan><tspan class="soft"> booting core system ........... </tspan><tspan class="brand">OK</tspan></text>
-    <text x="52" y="232"><tspan class="brand">&gt;</tspan><tspan class="soft"> loading modules [blog, projects, about]</tspan></text>
-    <text x="52" y="250"><tspan class="brand">&gt;</tspan><tspan class="soft"> syncing content index ......... </tspan><tspan class="brand">OK</tspan></text>
+  <g font-size="12" class="mono" text-anchor="middle">
+    <text x="450" y="214"><tspan class="brand">&gt;</tspan><tspan class="soft"> booting core system ........... </tspan><tspan class="brand">OK</tspan></text>
+    <text x="450" y="232"><tspan class="brand">&gt;</tspan><tspan class="soft"> loading modules [blog, projects, about]</tspan></text>
+    <text x="450" y="250"><tspan class="brand">&gt;</tspan><tspan class="soft"> syncing content index ......... </tspan><tspan class="brand">OK</tspan></text>
   </g>
 
   <!-- progress bar -->
-  <rect x="52" y="268" width="320" height="8" fill="none" stroke="#2a2a2a"/>
-  <rect x="53" y="269" width="0" height="6" fill="#a78bfa">
-    <animate attributeName="width" values="0;318" dur="3.5s" fill="freeze"/>
-  </rect>
+  <rect x="290" y="268" width="320" height="8" fill="none" stroke="#2a2a2a"/>
+  <rect x="291" y="269" width="318" height="6" fill="#a78bfa"/>
 
   <!-- pointer coords -->
   <text x="848" y="278" text-anchor="end" font-size="9" letter-spacing="2" class="mono dim">X 0000&#160;&#160;Y 0000</text>
